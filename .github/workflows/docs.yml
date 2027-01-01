@@ -5,6 +5,7 @@ on:
     branches: [main]
     tags: [v*]
   pull_request:
+  workflow_dispatch: # lets the docs be redeployed by hand, e.g. after rotating DOCUMENTER_KEY
 
 jobs:
   build:
